@@ -6,5 +6,5 @@ Este espaço documenta as decisões arquiteturais do projeto Aquila. Cada ADR re
 
 | Número | Título                        | Status    | Data       |
 |--------|--------------------------------|----------|------------|
-| [001](./001-cadastro-de-usuários) | Cadastro de usuários | Rejeitada  | 01/03/2025 |
+| [001](./cadastro-de-usuários) | Cadastro de usuários | Rejeitada  | 01/03/2025 |
 
