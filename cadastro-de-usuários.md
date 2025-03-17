@@ -15,8 +15,8 @@ Após extensiva avaliação, o mentor do projeto optou pela rejeição da propos
 ### **Racional:**
 
 <u>Dificuldade e Viabilidade</u>
-* **Implementação:** Keycloak é uma solução de gerenciamento de identidade e acesso, com recursos como SSO, MFA e suporte a protocolos como OAuth2 e SAML. Seu uso ainda encontra-se em experiência pelos desenvolvedores. Acerca do desenvolvimento de uma API própria para a função, foi considerada a falta de segurança que pudesse afetar os usuários.
-* **Tempo viável:** Com a experiência atual dos desenvolvedores, o mentor optou por manter o cadastro de usuários para projeto futuro, pois estava prejudicando o tempo de desenvolvimento da API base (sensores geográficos).
+* **Implementação:** Keycloak é uma solução de gerenciamento de identidade e acesso, com recursos como SSO, MFA e suporte a protocolos como OAuth2 e SAML. Seu uso ainda encontra-se em experiência pelos desenvolvedores. Acerca do desenvolvimento de uma API própria para a função, foi considerada a falta de segurança (não medida) e domínio das tecnologias necessárias para o mesmo.
+* **Tempo viável:** Com a experiência atual dos desenvolvedores, o mentor optou por manter o cadastro de usuários para um projeto futuro, pois estava prejudicando o tempo de desenvolvimento da API base (sensores geográficos).
 * **Segurança:** Keycloak oferece uma enorme base de segurança já testada no mercado. Em relação ao desenvolvimento de uma API para o gerenciamento de usuários, inúmeras falhas poderiam surgir dado o nível de experiência dos desenvolvedores.
 
 ## Consequências:
