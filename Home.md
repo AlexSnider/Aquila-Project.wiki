@@ -8,6 +8,6 @@ Este espaço documenta as decisões arquiteturais do projeto Aquila. Cada ADR re
 |--------|--------------------------------|----------|------------|
 | [001](./Cadastro-de-usuários) | Cadastro de usuários | Rejeitada  | 01/03/2025 |
 | [002](./Agrupamento-de-sensores) | Agrupamento de sensores | Aceita  | 01/01/2025 |
-| [003](./Tecnologias-utilizadas) | Tecnologias Utilizadas | Aceita  | 01/10/2025 |
+| [003](./Tecnologias-utilizadas) | Tecnologias Utilizadas | Aceita  | 01/10/2024 |
 
 
