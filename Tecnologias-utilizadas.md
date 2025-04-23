@@ -25,3 +25,14 @@ Nosso projeto envolve o desenvolvimento de uma API para registro de Sensores Geo
 
 #### Observabilidade
 * **OpenTelemetry e Jaeger Collector:** **OpenTelemetry** é conjunto de ferramentas e APIs padronizadas que permitem coletar, processar e exportar dados de rastreamento, métricas e logs de aplicações distribuídas, proporcionando uma forma eficiente de monitorar o desempenho e a saúde dos sistemas. **Jaeger** é uma ferramenta de rastreamento distribuído de código aberto, usada para monitorar e depurar aplicações, coletando e visualizando dados de rastreamento gerados pelo OpenTelemetry, ajudando a identificar gargalos de desempenho e otimizar a latência em sistemas complexos.
+
+A decisão foi baseada na viabilidade da implementação, no tempo necessário e nos requisitos de segurança.
+
+## Decisão:
+
+### Racional:
+<u>Viabilidade</u>
+
+
+## Consequências:
+
