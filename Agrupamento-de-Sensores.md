@@ -3,7 +3,7 @@
 ## Status: Aceito
 
 ## Contexto:
-O projeto envolve o desenvolvimento de uma API para registro de Sensores Geográficos, com foco na confiabilidade e integridade dos dados. Em discussões anteriores, identificou-se a necessidade de reestruturar o modelo de dados para introduzir o conceito de agrupamento de sensores, com o objetivo de melhorar a organização e facilitar o gerenciamento dos registros.
+Nosso projeto envolve o desenvolvimento de uma API para registro de Sensores Geográficos, com foco na confiabilidade e integridade dos dados. Em discussões anteriores, identificou-se a necessidade de reestruturar o modelo de dados para introduzir o conceito de agrupamento de sensores, com o objetivo de melhorar a organização e facilitar o gerenciamento dos registros.
 
 * **Agrupamento de Sensores:** O agrupamento de sensores organiza os sensores em grupos, onde cada sensor pertence a um único grupo. Cada grupo pode conter inúmeros sensores, e diversos grupos podem ser criados. Isso permite uma gestão estruturada e escalável dos dados.
 
