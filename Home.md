@@ -1,4 +1,4 @@
-# Decisões Arquiteturais (ADR)
+# Registro de Decisões Arquiteturais (ADR)
 
 Este espaço documenta as decisões arquiteturais do projeto Aquila. Cada ADR registra uma decisão importante que pode impactar a evolução do sistema.
 
