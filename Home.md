@@ -1,6 +1,6 @@
 # Registro de Decisões Arquiteturais (ADR)
 
-Este documento registra de forma estruturada as principais decisões arquiteturais tomadas durante o desenvolvimento do projeto Aquila, uma API voltada ao gerenciamento de sensores geográficos. Cada ADR representa uma escolha técnica relevante, documentando seu contexto, motivação, impactos e status. Este repositório é parte do compromisso da equipe com a manutenibilidade, rastreabilidade e evolução contínua do sistema.
+Este documento registra de forma estruturada as principais decisões arquiteturais tomadas durante o desenvolvimento do projeto Aquila, uma API voltada ao gerenciamento de sensores geográficos. Cada ADR representa uma escolha técnica relevante, documentando seu contexto, motivação, impactos e status. Este repositório é parte do compromisso com a manutenibilidade, rastreabilidade e evolução do sistema.
 
 ## Lista de ADRs
 
