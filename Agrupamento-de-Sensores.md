@@ -31,4 +31,4 @@ A introdução de grupos pode aumentar a complexidade no gerenciamento dos dados
 O agrupamento exigirá uma reestruturação completa da API para atender ao novo padrão, o que pode implicar em ajustes significativos nas rotas, validações e lógica de negócios. Além disso, será necessário revisar e possivelmente reformular o modelo de dados no banco, visando suportar o agrupamento de forma eficiente.
 
 **Melhorias futuras:**  
-Será possível adicionar filtros mais avançados e personalizar a organização e consulta dos grupos de sensores. No futuro, podem ser implementados tipos de agrupamentos dinâmicos ou hierárquicos para maior flexibilidade no gerenciamento. Também será possível melhorar o rastreamento e controle das mudanças nos grupos.
+Poderá ser avaliada a adição de filtros mais avançados e a personalização na organização e consulta dos grupos de sensores. Existe a possibilidade de implementar agrupamentos dinâmicos ou hierárquicos, caso se identifique a necessidade de maior flexibilidade no gerenciamento. Além disso, o rastreamento e controle de mudanças nos grupos podem ser aprimorados futuramente, conforme a evolução do uso da aplicação.
